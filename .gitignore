@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Data
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/

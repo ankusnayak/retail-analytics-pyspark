@@ -1,0 +1,7 @@
+transaction_id,order_date,ship_date,customer_id,customer_age,gender,product_id,product_category,quantity,unit_price,discount_pct,city,state,payment_type,order_status,ingestion_date
+183120,2025-05-31,2025-06-01,CUST98850,50,Female,PROD10926,Grocery,1,-40.433361183465315,,Chicago,IL,UPI,Delivered,2026-05-28
+107596,2024-07-31,2024-08-02,CUST76823,-4,F,PROD38199,Sports,0,550.54,,Houston,TX,Card,Cancelled,2026-05-28
+92627,2025-02-16,2025-02-17,CUST95405,127,M,PROD27433,Electronics,5,,,San Antonio,TX,COD,Returned,2026-05-28
+466531,2024-08-31,2024-09-03,CUST23844,2,Female,PROD24427,Fashion,0,440.45,,San Jose,CA,Card,Delivered,2026-05-28
+32231,2023-04-04,2023-04-02,CUST85681,58,M,PROD25307,Grocery,-4,42.14,137.86,Houston,TX,UPI,Returned,2026-05-28
+43013,2024-04-20,2024-04-22,CUST158632,166,Male,PROD34346,Fashion,-3,44.74,106.73,New York,NY,UPI,Returned,2026-05-28
